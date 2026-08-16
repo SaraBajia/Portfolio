@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sara El Bajia — Full Stack Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* =========================================================
+   LANGUAGE SYSTEM (FIXED)
+   ========================================================= */
+
+/* Hide English elements in French mode completely */
+body.lang-fr [data-en] {
+    display: none !important;
+}
+
+/* Hide French elements in English mode completely */
+body.lang-en [data-fr] {
+    display: none !important;
+}
+
+/* Ensure display consistency for list items and block elements */
+li [data-fr], li [data-en] {
+    display: inline-block;
+}
+
+/* =========================================================
+   ENGLISH TYPOGRAPHY
+   ========================================================= */
+
+body.lang-en {
+    word-spacing: 0.02em;
+}
+
+body.lang-en .bin-sub,
+body.lang-en .lvl,
+body.lang-en .tl-list,
+body.lang-en .manifest-body,
+body.lang-en .about-grid p {
+    line-height: 1.7;
+}
+
+.bin li {
+    line-height: 1.7;
+}
+
+/* =========================================================
+   LANGUAGE BUTTONS
+   ========================================================= */
+
+.lang-toggle {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.lang-toggle button {
+    cursor: pointer;
+}
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 4px;
+}
+</style>
+</head>
+
+<body class="lang-fr">
+
+<!-- =========================================================
+     NAVIGATION
+     ========================================================= -->
+
+<header class="nav">
+    <div class="nav-inner">
+
+        <div class="brand">
+            <span class="brand-mark"></span>
+            SARA.DEV
+        </div>
+
+        <nav class="links">
+
+            <a href="#about">
+                <span data-fr>Profil</span>
+                <span data-en>About</span>
+            </a>
+
+            <a href="#path">
+                <span data-fr>Parcours</span>
+                <span data-en>Path</span>
+            </a>
+
+            <a href="#skills">
+                <span data-fr>Compétences</span>
+                <span data-en>Skills</span>
+            </a>
+
+            <a href="#certificates">
+                <span data-fr>Certificats</span>
+                <span data-en>Certificates</span>
+            </a>
+
+            <a href="#project">
+                <span data-fr>Projet</span>
+                <span data-en>Project</span>
+            </a>
+
+            <a href="#contact">
+                <span data-fr>Contact</span>
+                <span data-en>Contact</span>
+            </a>
+
+        </nav>
+
+        <div class="lang-toggle">
+            <button id="btn-fr" class="active" type="button">FR</button>
+            <button id="btn-en" type="button">EN</button>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+
+<section class="hero">
+
+    <div class="scan-line"></div>
+
+    <div class="wrap">
+
+        <div class="eyebrow">
+            <span data-fr>Fiche article — développement</span>
+            <span data-en>Item record — development</span>
+        </div>
+
+        <h1>Sara El Bajia</h1>
+
+        
+
+        <p class="role">
+            <span data-fr>
+                Développeuse / Full Stack — étudiante BTS DAI, stagiaire chez Airbus Atlantic Maroc Composites.
+            </span>
+
+            <span data-en>
+                Full Stack Developer — BTS DAI student, intern at Airbus Atlantic Maroc Composites.
+            </span>
+        </p>
+
+        <div class="status-row">
+
+            <span class="pill">
+                <span class="dot"></span>
+
+                <span data-fr>
+                    Disponible — recherche premier poste
+                </span>
+
+                <span data-en>
+                    Available — seeking my first developer role
+                </span>
+            </span>
+
+            <span class="pill" style="border-color:var(--amber); color:var(--amber);">
+                Full stack developer
+            </span>
+
+        </div>
+
+        <a class="qr-link" href="https://github.com/SaraBajia" target="_blank" rel="noopener" aria-label="GitHub — SaraBajia">
+            <img class="qr-code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/SaraBajia&color=0B1620&bgcolor=F4F1E8" alt="QR code — github.com/SaraBajia">
+        </a>
+
+        <div class="barcode-caption" data-fr>
+            SCAN · GITHUB.COM/SARABAJIA
+        </div>
+
+        <div class="barcode-caption" data-en>
+            SCAN · GITHUB.COM/SARABAJIA
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+     ========================================================= -->
+
+<section id="about">
+
+    <div class="wrap">
+
+        <div class="section-head reveal">
+
+            <div>
+
+                <div class="section-tag" data-fr>
+                    01 — PROFIL
+                </div>
+
+                <div class="section-tag" data-en>
+                    01 — ABOUT
+                </div>
+
+                <div class="section-title" data-fr>
+                    Qui je suis
+                </div>
+
+                <div class="section-title" data-en>
+                    Who I am
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-grid reveal">
+
+            <div>
+
+                <p data-fr>
+                    Étudiante en BTS Développement d'Applications Informatiques à l'Institut Ibn Sina, motivée et passionnée par les nouvelles technologies. Sérieuse, organisée et autonome, je cherche à mettre en pratique mes compétences en développement logiciel et à participer à des projets innovants. J'ai effectué un stage chez Airbus Atlantic Maroc Composites, où j'ai conçu une application de bureau WPF/C# pour la gestion du stock informatique, connectée à une base de données MySQL.
+                </p>
+
+                <p data-en>
+                    I am a BTS student specializing in IT Application Development at Institut Ibn Sina, motivated and passionate about technology. Organized, autonomous and committed, I am looking to apply my software development skills and contribute to innovative projects. I completed an internship at Airbus Atlantic Maroc Composites, where I developed a WPF/C# desktop application for IT stock management connected to a MySQL database.
+                </p>
+
+
+                <p data-fr>
+                    Au-delà du développement logiciel, je m'intéresse de près à l'intelligence artificielle et à la cybersécurité, deux domaines que j'explore activement pour la suite de mon parcours.
+                </p>
+
+                <p data-en>
+                    Beyond software development, I am particularly interested in artificial intelligence and cybersecurity, two fields that I am actively exploring as the next steps in my learning journey.
+                </p>
+
+            </div>
+
+
+            <div class="about-side">
+
+                <div class="quote-card">
+
+                    <span class="quote-mark">"</span>
+
+                    <p class="quote-text" data-fr>
+                        Je transforme des flux d'inventaire complexes en interfaces simples — et j'apprends vite ce que je ne sais pas encore.
+                    </p>
+
+                    <p class="quote-text" data-en>
+                        I turn complex inventory workflows into simple interfaces — and I learn quickly what I do not know yet.
+                    </p>
+
+                </div>
+
+
+                <div class="stat-row">
+
+                    <div class="stat">
+
+                        <span class="stat-num">
+                            01
+                        </span>
+
+                        <span class="stat-label" data-fr>
+                            Appli déployée
+                        </span>
+
+                        <span class="stat-label" data-en>
+                            Deployed app
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <span class="stat-num">
+                            04
+                        </span>
+
+                        <span class="stat-label" data-fr>
+                            Certificats
+                        </span>
+
+                        <span class="stat-label" data-en>
+                            Certificates
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PATH / EDUCATION
+     ========================================================= -->
+
+<section id="path">
+
+    <div class="wrap">
+
+        <div class="section-head reveal">
+
+            <div>
+
+                <div class="section-tag" data-fr>
+                    02 — PARCOURS
+                </div>
+
+                <div class="section-tag" data-en>
+                    02 — PATH
+                </div>
+
+                <div class="section-title" data-fr>
+                    Formation & expérience
+                </div>
+
+                <div class="section-title" data-en>
+                    Education & experience
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="timeline reveal">
+
+
+            <!-- BAC -->
+
+            <div class="tl-item">
+
+                <span class="tl-date">
+                    2024–2025
+                </span>
+
+                <div class="tl-body">
+
+                    <h4 data-fr>
+                        Baccalauréat Sciences Physiques
+                    </h4>
+
+                    <h4 data-en>
+                        Baccalaureate — Physical Sciences
+                    </h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- BTS -->
+
+            <div class="tl-item">
+
+                <span class="tl-date">
+
+                    <span data-fr>
+                        2025–présent
+                    </span>
+
+                    <span data-en>
+                        2025–present
+                    </span>
+
+                </span>
+
+
+                <div class="tl-body">
+
+                    <h4 data-fr>
+                        BTS — Développement d'Applications Informatiques
+                    </h4>
+
+                    <h4 data-en>
+                        BTS — IT Application Development
+                    </h4>
+
+
+                    <p class="tl-sub">
+                        Institut Ibn Sina
+                    </p>
+
+
+                    <ul class="tl-list">
+
+                        <li>
+                            <span data-fr>Programmation orientée objet (C, C#)</span>
+                            <span data-en>Object-oriented programming (C, C#)</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Développement desktop avec WinForms</span>
+                            <span data-en>Desktop development with WinForms</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Bases de données relationnelles (SQL, MySQL)</span>
+                            <span data-en>Relational databases (SQL, MySQL)</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Développement web : HTML, CSS, JavaScript</span>
+                            <span data-en>Web development: HTML, CSS, JavaScript</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Algorithmique, structures de données et Python</span>
+                            <span data-en>Algorithms, data structures and Python</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- INTERNSHIP -->
+
+            <div class="tl-item">
+
+                <span class="tl-date">
+                    2026
+                </span>
+
+                <div class="tl-body">
+
+                    <h4 data-fr>
+                        Stage d'observation — Airbus Atlantic Maroc Composites
+                    </h4>
+
+                    <h4 data-en>
+                        Observation Internship — Airbus Atlantic Maroc Composites
+                    </h4>
+
+
+                    <ul class="tl-list">
+
+                        <li>
+                            <span data-fr>Découverte de l'environnement informatique et industriel de l'entreprise</span>
+                            <span data-en>Discovery of the company's IT and industrial environment</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Observation des procédures de gestion du matériel informatique</span>
+                            <span data-en>Observation of IT equipment management procedures</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Développement des compétences en communication, travail en équipe et organisation</span>
+                            <span data-en>Development of communication, teamwork and organizational skills</span>
+                        </li>
+
+                        <li>
+                            <span data-fr>Acquisition de connaissances sur les bonnes pratiques de gestion des équipements IT</span>
+                            <span data-en>Learning best practices for IT equipment management</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SKILLS
+     ========================================================= -->
+
+<section id="skills">
+
+    <div class="wrap">
+
+        <div class="section-head reveal">
+
+            <div>
+
+                <div class="section-tag" data-fr>
+                    03 — COMPÉTENCES
+                </div>
+
+                <div class="section-tag" data-en>
+                    03 — SKILLS
+                </div>
+
+                <div class="section-title" data-fr>
+                    Rayons de compétences
+                </div>
+
+                <div class="section-title" data-en>
+                    Skill inventory
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="bins reveal">
+
+
+            <!-- STEP 1 -->
+
+            <div class="bin">
+
+                <span class="bin-code">
+
+                    <span data-fr>
+                        1ère étape —
+                    </span>
+
+                    <span data-en>
+                        Step 1 —
+                    </span>
+
+                </span>
+
+
+                <h3 data-fr>
+                    Stack principale
+                </h3>
+
+                <h3 data-en>
+                    Core stack
+                </h3>
+
+
+                <div class="bin-sub" data-fr>
+                    Ce que j'utilise au quotidien pour construire
+                </div>
+
+                <div class="bin-sub" data-en>
+                    What I use to build projects
+                </div>
+
+
+                <ul>
+
+                    <li>
+                        C# / .NET
+                        <span class="lvl">
+                            WPF · Desktop applications
+                        </span>
+                    </li>
+
+
+                    <li>
+                        MySQL / SQL
+
+                        <span class="lvl" data-fr>
+                            Modélisation & requêtes
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Database design & queries
+                        </span>
+                    </li>
+
+
+                    <li>
+                        Python
+
+                        <span class="lvl" data-fr>
+                            Programmation · POO
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Programming · OOP
+                        </span>
+                    </li>
+
+
+                    <li>
+
+                        <span data-fr>
+                            Développement Web
+                        </span>
+
+                        <span data-en>
+                            Web Development
+                        </span>
+
+                        <span class="lvl">
+                            HTML · CSS · JavaScript
+                        </span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+
+            <div class="bin">
+
+                <span class="bin-code">
+
+                    <span data-fr>
+                        2ème étape —
+                    </span>
+
+                    <span data-en>
+                        Step 2 —
+                    </span>
+
+                </span>
+
+
+                <h3 data-fr>
+                    Outils quotidiens
+                </h3>
+
+                <h3 data-en>
+                    Daily tools
+                </h3>
+
+
+                <div class="bin-sub" data-fr>
+                    Ce qui accompagne chaque projet
+                </div>
+
+                <div class="bin-sub" data-en>
+                    Tools I use across projects
+                </div>
+
+
+                <ul>
+
+                    <li>
+                        Git & GitHub
+
+                        <span class="lvl" data-fr>
+                            Versionnage · gestion de projets
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Version control · project management
+                        </span>
+                    </li>
+
+
+                    <li>
+                        Visual Studio
+
+                        <span class="lvl" data-fr>
+                            Débogage
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Debugging
+                        </span>
+                    </li>
+
+
+                    <li>
+                        MySQL Workbench
+
+                        <span class="lvl" data-fr>
+                            Conception · requêtes SQL
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Database design · SQL queries
+                        </span>
+                    </li>
+
+
+                    <li>
+                        VS Code
+
+                        <span class="lvl" data-fr>
+                            Programmation · développement web
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Programming · web development
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+
+            <div class="bin">
+
+                <span class="bin-code">
+
+                    <span data-fr>
+                        3ème étape —
+                    </span>
+
+                    <span data-en>
+                        Step 3 —
+                    </span>
+
+                </span>
+
+
+                <h3 data-fr>
+                    En apprentissage
+                </h3>
+
+                <h3 data-en>
+                    Currently learning
+                </h3>
+
+
+                <div class="bin-sub" data-fr>
+                    Directions explorées pour la suite
+                </div>
+
+                <div class="bin-sub" data-en>
+                    Areas I am exploring next
+                </div>
+
+
+                <ul>
+
+                    <li>
+
+                        <span data-fr>
+                            Cybersécurité
+                        </span>
+
+                        <span data-en>
+                            Cybersecurity
+                        </span>
+
+                        <span class="lvl">
+                            RBAC · authentication · audit
+                        </span>
+
+                    </li>
+
+
+                    <li>
+
+                        <span data-fr>
+                            Intelligence artificielle
+                        </span>
+
+                        <span data-en>
+                            Artificial intelligence
+                        </span>
+
+                        <span class="lvl" data-fr>
+                            Concepts fondamentaux · exploration des technologies IA
+                        </span>
+
+                        <span class="lvl" data-en>
+                            Fundamental concepts · exploring AI technologies
+                        </span>
+
+                    </li>
+
+
+                    <li>
+
+                        <span data-fr>
+                            Développement Back-end
+                        </span>
+
+                        <span data-en>
+                            Back-end development
+                        </span>
+
+                        <span class="lvl">
+                            .NET · REST API · databases
+                        </span>
+
+                    </li>
+
+
+                    <li>
+
+                        <span data-fr>
+                            Développement mobile
+                        </span>
+
+                        <span data-en>
+                            Mobile development
+                        </span>
+
+                        <span class="lvl">
+                            Flutter · Dart · cross-platform apps
+                        </span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CERTIFICATES
+     ========================================================= -->
+
+<section id="certificates">
+
+    <div class="wrap">
+
+        <div class="section-head reveal">
+
+            <div>
+
+                <div class="section-tag" data-fr>
+                    04 — CERTIFICATS
+                </div>
+
+                <div class="section-tag" data-en>
+                    04 — CERTIFICATES
+                </div>
+
+                <div class="section-title" data-fr>
+                    Certifications
+                </div>
+
+                <div class="section-title" data-en>
+                    Certificates
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="cert-grid reveal">
+
+
+            <div class="cert-card">
+
+                <span class="cert-date">
+                    2024–2025
+                </span>
+
+                <h4 data-fr>
+                    Développement &amp; Carrière en tech
+                </h4>
+
+                <h4 data-en>
+                    Tech Development &amp; Career
+                </h4>
+
+                <p class="cert-org">
+                    ALX
+                </p>
+
+            </div>
+
+
+            <div class="cert-card">
+
+                <span class="cert-date">
+                    2025–2026
+                </span>
+
+                <h4 data-fr>
+                    Freelance
+                </h4>
+
+                <h4 data-en>
+                    Freelancing
+                </h4>
+
+                <p class="cert-org">
+                    ALX
+                </p>
+
+            </div>
+
+
+            <div class="cert-card">
+
+                <span class="cert-date">
+                    2025–2026
+                </span>
+
+                <h4 data-fr>
+                    Intelligence Artificielle
+                </h4>
+
+                <h4 data-en>
+                    Artificial Intelligence
+                </h4>
+
+                <p class="cert-org">
+                    ALX
+                </p>
+
+            </div>
+
+
+            <div class="cert-card">
+
+                <span class="cert-date">
+
+                    <span data-fr>
+                        2025–2026
+                    </span>
+
+                    <span data-en>
+                        2025–2026
+                    </span>
+
+                </span>
+
+                <h4 data-fr>
+                    Langage Python — bases de la programmation
+                </h4>
+
+                <h4 data-en>
+                    Python — Programming Fundamentals
+                </h4>
+
+                <p class="cert-org">
+                    freeCodeCamp
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURED PROJECT
+     ========================================================= -->
+
+<section id="project">
+
+    <div class="wrap">
+
+        <div class="section-head reveal">
+
+            <div>
+
+                <div class="section-tag" data-fr>
+                    05 — PROJET PHARE
+                </div>
+
+                <div class="section-tag" data-en>
+                    05 — FEATURED PROJECT
+                </div>
+
+                <div class="section-title" data-fr>
+                    Gestion de Stock IT
+                </div>
+
+                <div class="section-title" data-en>
+                    IT Stock Management
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="manifest reveal">
+
+            <div class="manifest-head">
+
+                <div>
+
+                    <h3>
+                        Gestion de Stock IT — Airbus Atlantic Maroc Composites
+                    </h3>
+
+                    <div class="sub" data-fr>
+                        Application de bureau WPF/C# · Base de données MySQL
+                    </div>
+
+                    <div class="sub" data-en>
+                        WPF/C# desktop application · MySQL database
+                    </div>
+
+                </div>
+
+
+                <span class="status-chip" data-fr>
+                    En production interne
+                </span>
+
+                <span class="status-chip" data-en>
+                    In internal use
+                </span>
+
+            </div>
+
+
+            <div class="manifest-body">
+
+                <p data-fr>
+                    Application développée pendant mon stage pour gérer le cycle de vie du matériel, des consommables et des pièces de rechange informatiques : suivi du stock, commandes, alertes et traçabilité complète des mouvements.
+                </p>
+
+                <p data-en>
+                    Application developed during my internship to manage the lifecycle of IT hardware, consumables and spare parts: stock tracking, orders, alerts and complete movement traceability.
+                </p>
+
+
+                <div class="log">
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Tableau de bord</b> — KPI en direct, graphiques (donut, barres, jauge), horloge temps réel
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Dashboard</b> — live KPIs, donut, bar and gauge charts, real-time clock
+                    </div>
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Commandes</b> — création, filtrage et suivi de statut avec badges colorés
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Orders</b> — creation, filtering and color-coded status tracking
+                    </div>
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Validation stock</b> — contrôle de disponibilité en temps réel avant sortie
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Stock validation</b> — real-time availability check before checkout
+                    </div>
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Journal des mouvements</b> — chaque entrée/sortie tracée dans une table dédiée
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Movement log</b> — every stock movement recorded in a dedicated table
+                    </div>
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Alertes</b> — notification automatique en cas de stock bas
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Alerts</b> — automatic low-stock notifications
+                    </div>
+
+
+                    <div class="log-line" data-fr>
+                        → <b>Export</b> — génération de rapports Excel en un clic
+                    </div>
+
+                    <div class="log-line" data-en>
+                        → <b>Export</b> — one-click Excel report generation
+                    </div>
+
+
+                </div>
+
+
+                <div class="stack">
+
+                    <span class="chip">
+                        C#
+                    </span>
+
+                    <span class="chip">
+                        WPF / XAML
+                    </span>
+
+                    <span class="chip">
+                        MySQL
+                    </span>
+
+                    <span class="chip">
+                        ClosedXML
+                    </span>
+
+                    <span class="chip" data-fr>
+                        Git — versionnage
+                    </span>
+
+                    <span class="chip" data-en>
+                        Git — version control
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+
+<section id="contact" class="contact">
+
+    <div class="wrap">
+
+        <div class="section-tag reveal" data-fr>
+            06 — CONTACT
+        </div>
+
+        <div class="section-tag reveal" data-en>
+            06 — CONTACT
+        </div>
+
+
+        <div class="contact-grid reveal">
+
+            <div>
+
+                <h2 data-fr>
+                    Travaillons ensemble.
+                </h2>
+
+                <h2 data-en>
+                    Let's work together.
+                </h2>
+
+
+                <p data-fr>
+                    Ouverte aux opportunités de premier poste en développement — n'hésitez pas à me contacter.
+                </p>
+
+                <p data-en>
+                    Open to first full-time developer opportunities — feel free to reach out.
+                </p>
+
+            </div>
+
+
+            <div class="contact-links">
+
+                <a href="mailto:bajiasara71@gmail.com">
+                    bajiasara71@gmail.com
+                </a>
+
+                <a href="tel:+212716233460">
+                    +212 716 233 460
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/sara-el-bajia?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    linkedin.com/in/sara-el-bajia
+                </a>
+
+                <a
+                    href="https://github.com/SaraBajia"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    github.com/SaraBajia
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer>
+
+    <span data-fr>
+        SARA.DEV · PORTFOLIO 2026 · MAROC
+    </span>
+
+    <span data-en>
+        SARA.DEV · PORTFOLIO 2026 · MOROCCO
+    </span>
+
+</footer>
+
+
+<!-- =========================================================
+     LANGUAGE SWITCH
+     ========================================================= -->
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const btnFr = document.getElementById("btn-fr");
+    const btnEn = document.getElementById("btn-en");
+
+    function setLanguage(language) {
+
+        if (language === "en") {
+
+            document.body.classList.remove("lang-fr");
+            document.body.classList.add("lang-en");
+
+            document.documentElement.lang = "en";
+
+            btnEn.classList.add("active");
+            btnFr.classList.remove("active");
+
+        } else {
+
+            document.body.classList.remove("lang-en");
+            document.body.classList.add("lang-fr");
+
+            document.documentElement.lang = "fr";
+
+            btnFr.classList.add("active");
+            btnEn.classList.remove("active");
+        }
+
+        localStorage.setItem("preferredLanguage", language);
+    }
+
+
+    btnFr.addEventListener("click", function () {
+        setLanguage("fr");
+    });
+
+
+    btnEn.addEventListener("click", function () {
+        setLanguage("en");
+    });
+
+
+    /* Restore user's last selected language */
+    const savedLanguage = localStorage.getItem("preferredLanguage");
+
+    if (savedLanguage === "en") {
+        setLanguage("en");
+    } else {
+        setLanguage("fr");
+    }
+
+});
+</script>
+
+</body>
+</html>
