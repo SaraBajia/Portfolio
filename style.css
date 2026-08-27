@@ -537,7 +537,7 @@ section {
 
   border: 1px solid var(--line-strong);
 
-  padding: 34px 30px 30px;
+  padding: 34px 30px;
 
   position: relative;
 }
@@ -1058,7 +1058,8 @@ section {
   transition:
     border-color 0.2s ease,
     color 0.2s ease,
-    background 0.2s ease;
+    background 0.2s ease,
+    transform 0.2s ease;
 }
 
 .chip:hover {
@@ -1067,6 +1068,93 @@ section {
   color: var(--ink);
 
   background: rgba(242, 169, 59, 0.05);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   GITHUB REPOSITORY BUTTON
+   ========================================================= */
+
+.github-btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 16px;
+
+  min-width: 205px;
+
+  margin-top: 32px;
+
+  padding: 12px 17px;
+
+  border: 1px solid var(--amber);
+
+  background: rgba(242, 169, 59, 0.08);
+
+  color: var(--amber);
+
+  text-decoration: none;
+
+  font-family: var(--mono);
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.04em;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.github-btn span:first-child {
+  white-space: nowrap;
+}
+
+.github-btn span:last-child {
+  color: var(--amber);
+
+  font-size: 17px;
+
+  line-height: 1;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.github-btn:hover {
+  color: #0B1620;
+
+  border-color: var(--amber);
+
+  background: var(--amber);
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 24px rgba(242, 169, 59, 0.18);
+}
+
+.github-btn:hover span:last-child {
+  color: #0B1620;
+
+  transform: translate(2px, -2px);
+}
+
+.github-btn:focus-visible {
+  outline: 2px solid var(--teal);
+
+  outline-offset: 4px;
 }
 
 
@@ -1200,6 +1288,7 @@ footer {
   .wrap {
     padding: 0 18px;
   }
+
 
   /* NAV */
 
@@ -1341,6 +1430,9 @@ footer {
     line-height: 1.75;
   }
 
+
+  /* PROJECT LOG */
+
   .log {
     padding-left: 17px;
   }
@@ -1357,6 +1449,9 @@ footer {
     left: -22px;
   }
 
+
+  /* TECHNOLOGY */
+
   .stack {
     gap: 7px;
   }
@@ -1365,6 +1460,23 @@ footer {
     font-size: 10.5px;
 
     padding: 5px 9px;
+  }
+
+
+  /* GITHUB BUTTON */
+
+  .github-btn {
+    width: 100%;
+
+    min-width: 0;
+
+    margin-top: 28px;
+
+    padding: 12px 15px;
+
+    font-size: 11px;
+
+    gap: 12px;
   }
 
 
@@ -1442,6 +1554,26 @@ footer {
     font-size: 11px;
   }
 
+
+  /* GITHUB BUTTON */
+
+  .github-btn {
+    width: 100%;
+
+    margin-top: 28px;
+
+    padding: 11px 13px;
+
+    font-size: 10.5px;
+
+    gap: 10px;
+  }
+
+  .github-btn span:last-child {
+    font-size: 15px;
+  }
+
+
   .contact h2 {
     font-size: 34px;
   }
@@ -1475,7 +1607,12 @@ footer {
 
   .bin:hover,
   .cert-card:hover,
-  .qr-link:hover {
+  .qr-link:hover,
+  .github-btn:hover {
+    transform: none;
+  }
+
+  .github-btn:hover span:last-child {
     transform: none;
   }
 
