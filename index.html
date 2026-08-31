@@ -3,11 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Sara El Bajia — Full Stack Developer</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
+
 <style>
 body.lang-fr [data-en] { display: none !important; }
 body.lang-en [data-fr] { display: none !important; }
@@ -25,432 +30,401 @@ button:focus-visible,
 a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
 </style>
 </head>
+
 <body class="lang-fr">
+
 <header class="nav">
     <div class="nav-inner">
         <div class="brand">
             <span class="brand-mark"></span>
             SARA.DEV
         </div>
-    <nav class="links">
-        <a href="#about"><span data-fr>Profil</span><span data-en>About</span></a>
-        <a href="#path"><span data-fr>Parcours</span><span data-en>Path</span></a>
-        <a href="#skills"><span data-fr>Compétences</span><span data-en>Skills</span></a>
-        <a href="#certificates"><span data-fr>Certificats</span><span data-en>Certificates</span></a>
-        <a href="#project"><span data-fr>Projet</span><span data-en>Project</span></a>
-        <a href="#contact"><span data-fr>Contact</span><span data-en>Contact</span></a>
-    </nav>
-    <div class="lang-toggle">
-        <button id="btn-fr" class="active" type="button">FR</button>
-        <button id="btn-en" type="button">EN</button>
+        <nav class="links">
+            <a href="#about"><span data-fr>Profil</span><span data-en>About</span></a>
+            <a href="#path"><span data-fr>Parcours</span><span data-en>Path</span></a>
+            <a href="#skills"><span data-fr>Compétences</span><span data-en>Skills</span></a>
+            <a href="#certificates"><span data-fr>Certificats</span><span data-en>Certificates</span></a>
+            <a href="#project"><span data-fr>Projet</span><span data-en>Project</span></a>
+            <a href="#contact"><span data-fr>Contact</span><span data-en>Contact</span></a>
+        </nav>
+        <div class="lang-toggle">
+            <button id="btn-fr" class="active" type="button">FR</button>
+            <button id="btn-en" type="button">EN</button>
+        </div>
     </div>
-</div>
 </header>
+
 <section class="hero">
     <div class="scan-line"></div>
-<div class="wrap">
-    <div class="eyebrow">
-        <span data-fr>Fiche article — développement</span>
-        <span data-en>Item record — development</span>
+    <div class="wrap">
+        <div class="eyebrow">
+            <span data-fr>Fiche article — développement</span>
+            <span data-en>Item record — development</span>
+        </div>
+        <h1>Sara El Bajia</h1>
+        <p class="role">
+            <span data-fr>Développeuse / Full Stack — étudiante BTS DAI.</span>
+            <span data-en>Full Stack Developer — BTS DAI student.</span>
+        </p>
+        <div class="status-row">
+            <span class="pill">
+                <span class="dot"></span>
+                <span data-fr>Disponible — recherche premier poste</span>
+                <span data-en>Available — seeking my first developer role</span>
+            </span>
+            <span class="pill" style="border-color:var(--amber); color:var(--amber);">Full stack developer</span>
+        </div>
+        <a class="qr-link" href="https://github.com/SaraBajia" target="_blank" rel="noopener" aria-label="GitHub — SaraBajia">
+            <img class="qr-code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/SaraBajia&color=0B1620&bgcolor=F4F1E8" alt="QR code — github.com/SaraBajia">
+        </a>
+        <div class="barcode-caption" data-fr>SCAN · GITHUB.COM/SARABAJIA</div>
+        <div class="barcode-caption" data-en>SCAN · GITHUB.COM/SARABAJIA</div>
     </div>
-    <h1>Sara El Bajia</h1>
-    <p class="role">
-        <span data-fr>Développeuse / Full Stack — étudiante BTS DAI.</span>
-        <span data-en>Full Stack Developer — BTS DAI student.</span>
-    </p>
-    <div class="status-row">
-        <span class="pill">
-            <span class="dot"></span>
-            <span data-fr>Disponible — recherche premier poste</span>
-            <span data-en>Available — seeking my first developer role</span>
-        </span>
-        <span class="pill" style="border-color:var(--amber); color:var(--amber);">
-            Full stack developer
-        </span>
-    </div>
-    <a class="qr-link" href="https://github.com/SaraBajia" target="_blank" rel="noopener" aria-label="GitHub — SaraBajia">
-        <img
-            class="qr-code"
-            src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/SaraBajia&color=0B1620&bgcolor=F4F1E8"
-            alt="QR code — github.com/SaraBajia">
-    </a>
-    <div class="barcode-caption" data-fr>SCAN · GITHUB.COM/SARABAJIA</div>
-    <div class="barcode-caption" data-en>SCAN · GITHUB.COM/SARABAJIA</div>
-</div>
 </section>
+
 <section id="about">
     <div class="wrap">
-    <div class="section-head reveal">
-        <div>
-            <div class="section-tag" data-fr>01 — PROFIL</div>
-            <div class="section-tag" data-en>01 — ABOUT</div>
-            <div class="section-title" data-fr>Qui je suis</div>
-            <div class="section-title" data-en>Who I am</div>
-        </div>
-    </div>
-    <div class="about-grid reveal">
-        <div>
-            <p data-fr>
-                Étudiante en BTS Développement d'Applications Informatiques à l'Institut Ibn Sina, motivée et passionnée par les nouvelles technologies. Sérieuse, organisée et autonome, je cherche à mettre en pratique mes compétences en développement logiciel et à participer à des projets innovants.
-            </p>
-            <p data-en>
-                I am a BTS student specializing in IT Application Development at Institut Ibn Sina, motivated and passionate about technology. Organized, autonomous and committed, I am looking to apply my software development skills and contribute to innovative projects.
-            </p>
-            <p data-fr>
-                J'ai effectué un stage chez Airbus Atlantic Maroc Composites, où j'ai travaillé sur une application desktop de gestion de stock développée avec C# / WPF et connectée à une base de données MySQL. Cette expérience m'a permis de renforcer mes compétences en développement, bases de données, conception d'interfaces et résolution de problèmes.
-            </p>
-            <p data-en>
-                I completed an internship at Airbus Atlantic Maroc Composites, where I worked on a desktop IT stock management application developed with C# / WPF and connected to a MySQL database. This experience helped me strengthen my skills in software development, databases, interface design and problem-solving.
-            </p>
-            <p data-fr>
-                Je m'intéresse également à l'intelligence artificielle, à la cybersécurité et au développement back-end, que je souhaite approfondir progressivement dans la suite de mon parcours.
-            </p>
-            <p data-en>
-                I am also interested in artificial intelligence, cybersecurity and back-end development, which I plan to explore further as I continue my learning journey.
-            </p>
-        </div>
-        <div class="about-side">
-            <div class="quote-card">
-                <span class="quote-mark">"</span>
-                <p class="quote-text" data-fr>
-                    Je transforme des besoins concrets en solutions simples, tout en continuant à apprendre et à construire.
-                </p>
-                <p class="quote-text" data-en>
-                    I turn real-world needs into simple solutions while continuously learning and building.
-                </p>
+        <div class="section-head reveal">
+            <div>
+                <div class="section-tag" data-fr>01 — PROFIL</div>
+                <div class="section-tag" data-en>01 — ABOUT</div>
+                <div class="section-title" data-fr>Qui je suis</div>
+                <div class="section-title" data-en>Who I am</div>
             </div>
-            <div class="stat-row">
-                <div class="stat">
-                    <span class="stat-num">02</span>
-                    <span class="stat-label" data-fr>Projets</span>
-                    <span class="stat-label" data-en>Projects</span>
+        </div>
+
+        <div class="about-grid reveal">
+            <div>
+                <p data-fr>Étudiante en BTS Développement d'Applications Informatiques à l'Institut Ibn Sina, motivée et passionnée par les nouvelles technologies. Sérieuse, organisée et autonome, je cherche à mettre en pratique mes compétences en développement logiciel et à participer à des projets innovants.</p>
+                <p data-en>I am a BTS student specializing in IT Application Development at Institut Ibn Sina, motivated and passionate about technology. Organized, autonomous and committed, I am looking to apply my software development skills and contribute to innovative projects.</p>
+
+                <p data-fr>J'ai effectué un stage chez Airbus Atlantic Maroc Composites, où j'ai travaillé sur une application desktop de gestion de stock développée avec C# / WPF et connectée à une base de données MySQL. Cette expérience m'a permis de renforcer mes compétences en développement, bases de données, conception d'interfaces et résolution de problèmes.</p>
+                <p data-en>I completed an internship at Airbus Atlantic Maroc Composites, where I worked on a desktop IT stock management application developed with C# / WPF and connected to a MySQL database. This experience helped me strengthen my skills in software development, databases, interface design and problem-solving.</p>
+
+                <p data-fr>Je m'intéresse également à l'intelligence artificielle, à la cybersécurité et au développement back-end, que je souhaite approfondir progressivement dans la suite de mon parcours.</p>
+                <p data-en>I am also interested in artificial intelligence, cybersecurity and back-end development, which I plan to explore further as I continue my learning journey.</p>
+            </div>
+
+            <div class="about-side">
+                <div class="quote-card">
+                    <span class="quote-mark">"</span>
+                    <p class="quote-text" data-fr>Je transforme des besoins concrets en solutions simples, tout en continuant à apprendre et à construire.</p>
+                    <p class="quote-text" data-en>I turn real-world needs into simple solutions while continuously learning and building.</p>
                 </div>
-                <div class="stat">
-                    <span class="stat-num">04</span>
-                    <span class="stat-label" data-fr>Certificats</span>
-                    <span class="stat-label" data-en>Certificates</span>
+
+                <div class="stat-row">
+                    <div class="stat">
+                        <span class="stat-num">02</span>
+                        <span class="stat-label" data-fr>Projets</span>
+                        <span class="stat-label" data-en>Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">04</span>
+                        <span class="stat-label" data-fr>Certificats</span>
+                        <span class="stat-label" data-en>Certificates</span>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
 </section>
+
 <section id="path">
     <div class="wrap">
-    <div class="section-head reveal">
-        <div>
-            <div class="section-tag" data-fr>02 — PARCOURS</div>
-            <div class="section-tag" data-en>02 — PATH</div>
-            <div class="section-title" data-fr>Formation & expérience</div>
-            <div class="section-title" data-en>Education & experience</div>
+        <div class="section-head reveal">
+            <div>
+                <div class="section-tag" data-fr>02 — PARCOURS</div>
+                <div class="section-tag" data-en>02 — PATH</div>
+                <div class="section-title" data-fr>Formation & expérience</div>
+                <div class="section-title" data-en>Education & experience</div>
+            </div>
+        </div>
+
+        <div class="timeline reveal">
+            <div class="tl-item">
+                <span class="tl-date">2024–2025</span>
+                <div class="tl-body">
+                    <h4 data-fr>Baccalauréat — Sciences Physiques</h4>
+                    <h4 data-en>Baccalaureate — Physical Sciences</h4>
+                </div>
+            </div>
+
+            <div class="tl-item">
+                <span class="tl-date">
+                    <span data-fr>2025–présent</span>
+                    <span data-en>2025–present</span>
+                </span>
+                <div class="tl-body">
+                    <h4 data-fr>BTS — Développement d'Applications Informatiques</h4>
+                    <h4 data-en>BTS — IT Application Development</h4>
+                    <p class="tl-sub">Institut Ibn Sina</p>
+                    <ul class="tl-list">
+                        <li><span data-fr>Programmation orientée objet avec C et C#</span><span data-en>Object-oriented programming with C and C#</span></li>
+                        <li><span data-fr>Développement d'applications desktop</span><span data-en>Desktop application development</span></li>
+                        <li><span data-fr>Bases de données relationnelles — SQL / MySQL</span><span data-en>Relational databases — SQL / MySQL</span></li>
+                        <li><span data-fr>Développement web — HTML, CSS, JavaScript</span><span data-en>Web development — HTML, CSS, JavaScript</span></li>
+                        <li><span data-fr>Algorithmique, structures de données et Python</span><span data-en>Algorithms, data structures and Python</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tl-item">
+                <span class="tl-date">2026</span>
+                <div class="tl-body">
+                    <h4 data-fr>Expérience professionnelle — Airbus Atlantic Maroc Composites</h4>
+                    <h4 data-en>Professional experience — Airbus Atlantic Maroc Composites</h4>
+                    <ul class="tl-list">
+                        <li><span data-fr>Découverte de l'environnement informatique et industriel de l'entreprise</span><span data-en>Discovery of the company's IT and industrial environment</span></li>
+                        <li><span data-fr>Analyse des besoins liés à la gestion du matériel informatique</span><span data-en>Analysis of IT equipment management needs</span></li>
+                        <li><span data-fr>Conception d'une application desktop de gestion de stock</span><span data-en>Design of a desktop IT stock management application</span></li>
+                        <li><span data-fr>Développement avec C# / WPF et connexion à MySQL</span><span data-en>Development with C# / WPF and MySQL integration</span></li>
+                        <li><span data-fr>Mise en pratique de bonnes pratiques de développement et de gestion des données</span><span data-en>Application of software development and data management practices</span></li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </div>
-    <div class="timeline reveal">
-        <div class="tl-item">
-            <span class="tl-date">2024–2025</span>
-            <div class="tl-body">
-                <h4 data-fr>Baccalauréat — Sciences Physiques</h4>
-                <h4 data-en>Baccalaureate — Physical Sciences</h4>
-            </div>
-        </div>
-        <div class="tl-item">
-            <span class="tl-date">
-                <span data-fr>2025–présent</span>
-                <span data-en>2025–present</span>
-            </span>
-            <div class="tl-body">
-                <h4 data-fr>BTS — Développement d'Applications Informatiques</h4>
-                <h4 data-en>BTS — IT Application Development</h4>
-                <p class="tl-sub">Institut Ibn Sina</p>
-                <ul class="tl-list">
-                    <li><span data-fr>Programmation orientée objet avec C et C#</span><span data-en>Object-oriented programming with C and C#</span></li>
-                    <li><span data-fr>Développement d'applications desktop</span><span data-en>Desktop application development</span></li>
-                    <li><span data-fr>Bases de données relationnelles — SQL / MySQL</span><span data-en>Relational databases — SQL / MySQL</span></li>
-                    <li><span data-fr>Développement web — HTML, CSS, JavaScript</span><span data-en>Web development — HTML, CSS, JavaScript</span></li>
-                    <li><span data-fr>Algorithmique, structures de données et Python</span><span data-en>Algorithms, data structures and Python</span></li>
-                </ul>
-            </div>
-        </div>
-        <div class="tl-item">
-            <span class="tl-date">2026</span>
-            <div class="tl-body">
-                <h4 data-fr>Expérience professionnelle — Airbus Atlantic Maroc Composites</h4>
-                <h4 data-en>Professional experience — Airbus Atlantic Maroc Composites</h4>
-                <ul class="tl-list">
-                    <li><span data-fr>Découverte de l'environnement informatique et industriel de l'entreprise</span><span data-en>Discovery of the company's IT and industrial environment</span></li>
-                    <li><span data-fr>Analyse des besoins liés à la gestion du matériel informatique</span><span data-en>Analysis of IT equipment management needs</span></li>
-                    <li><span data-fr>Conception d'une application desktop de gestion de stock</span><span data-en>Design of a desktop IT stock management application</span></li>
-                    <li><span data-fr>Développement avec C# / WPF et connexion à MySQL</span><span data-en>Development with C# / WPF and MySQL integration</span></li>
-                    <li><span data-fr>Mise en pratique de bonnes pratiques de développement et de gestion des données</span><span data-en>Application of software development and data management practices</span></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
 </section>
+
 <section id="skills">
     <div class="wrap">
-    <div class="section-head reveal">
-        <div>
-            <div class="section-tag" data-fr>03 — COMPÉTENCES</div>
-            <div class="section-tag" data-en>03 — SKILLS</div>
-            <div class="section-title" data-fr>Technologies & développement</div>
-            <div class="section-title" data-en>Technologies & development</div>
+        <div class="section-head reveal">
+            <div>
+                <div class="section-tag" data-fr>03 — COMPÉTENCES</div>
+                <div class="section-tag" data-en>03 — SKILLS</div>
+                <div class="section-title" data-fr>Technologies & développement</div>
+                <div class="section-title" data-en>Technologies & development</div>
+            </div>
+        </div>
+
+        <div class="bins reveal">
+            <div class="bin">
+                <span class="bin-code"><span data-fr>01 — DÉVELOPPEMENT</span><span data-en>01 — DEVELOPMENT</span></span>
+                <h3 data-fr>Développement logiciel</h3>
+                <h3 data-en>Software development</h3>
+                <div class="bin-sub" data-fr>Technologies utilisées pour concevoir des applications</div>
+                <div class="bin-sub" data-en>Technologies I use to build applications</div>
+                <ul>
+                    <li>C# / .NET<span class="lvl">WPF · Desktop</span></li>
+                    <li>SQL / MySQL<span class="lvl" data-fr>Modélisation · requêtes</span><span class="lvl" data-en>Database design · queries</span></li>
+                    <li>Python<span class="lvl" data-fr>Programmation · POO</span><span class="lvl" data-en>Programming · OOP</span></li>
+                    <li><span data-fr>Git & GitHub</span><span data-en>Git & GitHub</span><span class="lvl" data-fr>Versionnage · collaboration</span><span class="lvl" data-en>Version control · collaboration</span></li>
+                </ul>
+            </div>
+
+            <div class="bin">
+                <span class="bin-code"><span data-fr>02 — WEB & API</span><span data-en>02 — WEB & API</span></span>
+                <h3 data-fr>Web & intégration</h3>
+                <h3 data-en>Web & integration</h3>
+                <div class="bin-sub" data-fr>Construction d'interfaces et communication entre applications</div>
+                <div class="bin-sub" data-en>Interfaces and communication between applications</div>
+                <ul>
+                    <li><span data-fr>Front-end</span><span data-en>Front-end</span><span class="lvl">HTML · CSS · JavaScript</span></li>
+                    <li><span data-fr>REST API</span><span data-en>REST API</span><span class="lvl" data-fr>Requêtes · intégration</span><span class="lvl" data-en>Requests · integration</span></li>
+                    <li><span data-fr>Bases de données</span><span data-en>Databases</span><span class="lvl">MySQL · SQL</span></li>
+                    <li><span data-fr>Outils de développement</span><span data-en>Development tools</span><span class="lvl">VS Code · Visual Studio</span></li>
+                </ul>
+            </div>
+
+            <div class="bin">
+                <span class="bin-code"><span data-fr>03 — EXPLORATION</span><span data-en>03 — LEARNING</span></span>
+                <h3 data-fr>Technologies en développement</h3>
+                <h3 data-en>Currently learning</h3>
+                <div class="bin-sub" data-fr>Domaines que je développe progressivement</div>
+                <div class="bin-sub" data-en>Areas I am progressively developing</div>
+                <ul>
+                    <li><span data-fr>Back-end</span><span data-en>Back-end development</span><span class="lvl">.NET · REST API</span></li>
+                    <li><span data-fr>Cybersécurité</span><span data-en>Cybersecurity</span><span class="lvl">Authentication · RBAC · audit</span></li>
+                    <li><span data-fr>Intelligence artificielle</span><span data-en>Artificial intelligence</span><span class="lvl" data-fr>Fondamentaux · exploration</span><span class="lvl" data-en>Fundamentals · exploration</span></li>
+                    <li><span data-fr>Développement mobile</span><span data-en>Mobile development</span><span class="lvl">Flutter · Dart</span></li>
+                </ul>
+            </div>
         </div>
     </div>
-    <div class="bins reveal">
-        <div class="bin">
-            <span class="bin-code">
-                <span data-fr>01 — DÉVELOPPEMENT</span>
-                <span data-en>01 — DEVELOPMENT</span>
-            </span>
-            <h3 data-fr>Développement logiciel</h3>
-            <h3 data-en>Software development</h3>
-            <div class="bin-sub" data-fr>Technologies utilisées pour concevoir des applications</div>
-            <div class="bin-sub" data-en>Technologies I use to build applications</div>
-            <ul>
-                <li>C# / .NET<span class="lvl">WPF · Desktop</span></li>
-                <li>SQL / MySQL<span class="lvl" data-fr>Modélisation · requêtes</span><span class="lvl" data-en>Database design · queries</span></li>
-                <li>Python<span class="lvl" data-fr>Programmation · POO</span><span class="lvl" data-en>Programming · OOP</span></li>
-                <li><span data-fr>Git & GitHub</span><span data-en>Git & GitHub</span><span class="lvl" data-fr>Versionnage · collaboration</span><span class="lvl" data-en>Version control · collaboration</span></li>
-            </ul>
-        </div>
-        <div class="bin">
-            <span class="bin-code">
-                <span data-fr>02 — WEB & API</span>
-                <span data-en>02 — WEB & API</span>
-            </span>
-            <h3 data-fr>Web & intégration</h3>
-            <h3 data-en>Web & integration</h3>
-            <div class="bin-sub" data-fr>Construction d'interfaces et communication entre applications</div>
-            <div class="bin-sub" data-en>Interfaces and communication between applications</div>
-            <ul>
-                <li><span data-fr>Front-end</span><span data-en>Front-end</span><span class="lvl">HTML · CSS · JavaScript</span></li>
-                <li><span data-fr>REST API</span><span data-en>REST API</span><span class="lvl" data-fr>Requêtes · intégration</span><span class="lvl" data-en>Requests · integration</span></li>
-                <li><span data-fr>Bases de données</span><span data-en>Databases</span><span class="lvl">MySQL · SQL</span></li>
-                <li><span data-fr>Outils de développement</span><span data-en>Development tools</span><span class="lvl">VS Code · Visual Studio</span></li>
-            </ul>
-        </div>
-        <div class="bin">
-            <span class="bin-code">
-                <span data-fr>03 — EXPLORATION</span>
-                <span data-en>03 — LEARNING</span>
-            </span>
-            <h3 data-fr>Technologies en développement</h3>
-            <h3 data-en>Currently learning</h3>
-            <div class="bin-sub" data-fr>Domaines que je développe progressivement</div>
-            <div class="bin-sub" data-en>Areas I am progressively developing</div>
-            <ul>
-                <li><span data-fr>Back-end</span><span data-en>Back-end development</span><span class="lvl">.NET · REST API</span></li>
-                <li><span data-fr>Cybersécurité</span><span data-en>Cybersecurity</span><span class="lvl">Authentication · RBAC · audit</span></li>
-                <li><span data-fr>Intelligence artificielle</span><span data-en>Artificial intelligence</span><span class="lvl" data-fr>Fondamentaux · exploration</span><span class="lvl" data-en>Fundamentals · exploration</span></li>
-                <li><span data-fr>Développement mobile</span><span data-en>Mobile development</span><span class="lvl">Flutter · Dart</span></li>
-            </ul>
-        </div>
-    </div>
-</div>
 </section>
+
 <section id="certificates">
     <div class="wrap">
-    <div class="section-head reveal">
-        <div>
-            <div class="section-tag" data-fr>04 — CERTIFICATS</div>
-            <div class="section-tag" data-en>04 — CERTIFICATES</div>
-            <div class="section-title" data-fr>Certifications & apprentissage</div>
-            <div class="section-title" data-en>Certifications & learning</div>
+        <div class="section-head reveal">
+            <div>
+                <div class="section-tag" data-fr>04 — CERTIFICATS</div>
+                <div class="section-tag" data-en>04 — CERTIFICATES</div>
+                <div class="section-title" data-fr>Certifications & apprentissage</div>
+                <div class="section-title" data-en>Certifications & learning</div>
+            </div>
+        </div>
+
+        <div class="cert-grid reveal">
+            <div class="cert-card">
+                <span class="cert-date">2024–2025</span>
+                <h4 data-fr>Développement & carrière dans la tech</h4>
+                <h4 data-en>Tech Development & Career</h4>
+                <p class="cert-org">ALX</p>
+            </div>
+            <div class="cert-card">
+                <span class="cert-date">2025–2026</span>
+                <h4 data-fr>Freelancing</h4>
+                <h4 data-en>Freelancing</h4>
+                <p class="cert-org">ALX</p>
+            </div>
+            <div class="cert-card">
+                <span class="cert-date">2025–2026</span>
+                <h4 data-fr>Intelligence artificielle</h4>
+                <h4 data-en>Artificial Intelligence</h4>
+                <p class="cert-org">ALX</p>
+            </div>
+            <div class="cert-card">
+                <span class="cert-date">2025–2026</span>
+                <h4 data-fr>Python — bases de la programmation</h4>
+                <h4 data-en>Python — Programming Fundamentals</h4>
+                <p class="cert-org">freeCodeCamp</p>
+            </div>
         </div>
     </div>
-    <div class="cert-grid reveal">
-        <div class="cert-card">
-            <span class="cert-date">2024–2025</span>
-            <h4 data-fr>Développement & carrière dans la tech</h4>
-            <h4 data-en>Tech Development & Career</h4>
-            <p class="cert-org">ALX</p>
-        </div>
-        <div class="cert-card">
-            <span class="cert-date">2025–2026</span>
-            <h4 data-fr>Freelancing</h4>
-            <h4 data-en>Freelancing</h4>
-            <p class="cert-org">ALX</p>
-        </div>
-        <div class="cert-card">
-            <span class="cert-date">2025–2026</span>
-            <h4 data-fr>Intelligence artificielle</h4>
-            <h4 data-en>Artificial Intelligence</h4>
-            <p class="cert-org">ALX</p>
-        </div>
-        <div class="cert-card">
-            <span class="cert-date">2025–2026</span>
-            <h4 data-fr>Python — bases de la programmation</h4>
-            <h4 data-en>Python — Programming Fundamentals</h4>
-            <p class="cert-org">freeCodeCamp</p>
-        </div>
-    </div>
-</div>
 </section>
+
 <section id="project">
     <div class="wrap">
-    <div class="section-head reveal">
-        <div>
-            <div class="section-tag" data-fr>05 — PROJET PHARE</div>
-            <div class="section-tag" data-en>05 — FEATURED PROJECT</div>
-            <div class="section-title" data-fr>Projets</div>
-            <div class="section-title" data-en>Projects</div>
-        </div>
-    </div>
-    <!-- PROJECT 1 -->
-    <div class="manifest reveal">
-        <div class="manifest-head">
+        <div class="section-head reveal">
             <div>
-                <h3>Gestion de Stock IT — Airbus Atlantic Maroc Composites</h3>
-                <div class="sub" data-fr>Application de bureau WPF/C# · Base de données MySQL</div>
-                <div class="sub" data-en>WPF/C# desktop application · MySQL database</div>
-            </div>
-            <span class="status-chip" data-fr>En production interne</span>
-            <span class="status-chip" data-en>In internal use</span>
-        </div>
-        <div class="manifest-body">
-            <p data-fr>
-                Application développée pendant mon stage pour gérer le cycle de vie du matériel,
-                des consommables et des pièces de rechange informatiques : suivi du stock,
-                commandes, alertes et traçabilité complète des mouvements.
-            </p>
-            <p data-en>
-                Application developed during my internship to manage the lifecycle of IT hardware,
-                consumables and spare parts: stock tracking, orders, alerts and complete movement traceability.
-            </p>
-            <div class="log">
-                <div class="log-line" data-fr>→ <b>Tableau de bord</b> — KPI en direct, graphiques (donut, barres, jauge), horloge temps réel</div>
-                <div class="log-line" data-en>→ <b>Dashboard</b> — live KPIs, donut, bar and gauge charts, real-time clock</div>
-                <div class="log-line" data-fr>→ <b>Commandes</b> — création, filtrage et suivi de statut avec badges colorés</div>
-                <div class="log-line" data-en>→ <b>Orders</b> — creation, filtering and color-coded status tracking</div>
-                <div class="log-line" data-fr>→ <b>Validation stock</b> — contrôle de disponibilité en temps réel avant sortie</div>
-                <div class="log-line" data-en>→ <b>Stock validation</b> — real-time availability check before checkout</div>
-                <div class="log-line" data-fr>→ <b>Journal des mouvements</b> — chaque entrée/sortie tracée dans une table dédiée</div>
-                <div class="log-line" data-en>→ <b>Movement log</b> — every stock movement recorded in a dedicated table</div>
-                <div class="log-line" data-fr>→ <b>Alertes</b> — notification automatique en cas de stock bas</div>
-                <div class="log-line" data-en>→ <b>Alerts</b> — automatic low-stock notifications</div>
-                <div class="log-line" data-fr>→ <b>Export</b> — génération de rapports Excel en un clic</div>
-                <div class="log-line" data-en>→ <b>Export</b> — one-click Excel report generation</div>
-            </div>
-            <div class="stack">
-                <span class="chip">C#</span>
-                <span class="chip">WPF / XAML</span>
-                <span class="chip">MySQL</span>
-                <span class="chip">ClosedXML</span>
-                <span class="chip" data-fr>Git — versionnage</span>
-                <span class="chip" data-en>Git — version control</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/SaraBajia/Gestion_de_stock"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="github-btn">
-                    <span>GitHub Repository</span>
-                    <span>↗</span>
-                </a>
+                <div class="section-tag" data-fr>05 — PROJET PHARE</div>
+                <div class="section-tag" data-en>05 — FEATURED PROJECT</div>
+                <div class="section-title" data-fr>Projets</div>
+                <div class="section-title" data-en>Projects</div>
             </div>
         </div>
-    </div>
-    <!-- PROJECT 2 -->
-    <div class="manifest reveal" style="margin-top:28px;">
-        <div class="manifest-head">
-            <div>
-                <h3>JobTrack Professional</h3>
-                <div class="sub" data-fr>Application web Full Stack · React + ASP.NET/C# · Base de données MySQL</div>
-                <div class="sub" data-en>Full Stack web application · React + ASP.NET/C# · MySQL database</div>
+
+        <div class="manifest reveal">
+            <div class="manifest-head">
+                <div>
+                    <h3>Gestion de Stock IT — Airbus Atlantic Maroc Composites</h3>
+                    <div class="sub" data-fr>Application de bureau WPF/C# · Base de données MySQL</div>
+                    <div class="sub" data-en>WPF/C# desktop application · MySQL database</div>
+                </div>
+                <span class="status-chip" data-fr>En production interne</span>
+                <span class="status-chip" data-en>In internal use</span>
             </div>
-            <span class="status-chip" data-fr>Projet personnel</span>
-            <span class="status-chip" data-en>Personal project</span>
+
+            <div class="manifest-body">
+                <p data-fr>Application développée pendant mon stage pour gérer le cycle de vie du matériel, des consommables et des pièces de rechange informatiques : suivi du stock, commandes, alertes et traçabilité complète des mouvements.</p>
+                <p data-en>Application developed during my internship to manage the lifecycle of IT hardware, consumables and spare parts: stock tracking, orders, alerts and complete movement traceability.</p>
+
+                <div class="log">
+                    <div class="log-line" data-fr>→ <b>Tableau de bord</b> — KPI en direct, graphiques (donut, barres, jauge), horloge temps réel</div>
+                    <div class="log-line" data-en>→ <b>Dashboard</b> — live KPIs, donut, bar and gauge charts, real-time clock</div>
+                    <div class="log-line" data-fr>→ <b>Commandes</b> — création, filtrage et suivi de statut avec badges colorés</div>
+                    <div class="log-line" data-en>→ <b>Orders</b> — creation, filtering and color-coded status tracking</div>
+                    <div class="log-line" data-fr>→ <b>Validation stock</b> — contrôle de disponibilité en temps réel avant sortie</div>
+                    <div class="log-line" data-en>→ <b>Stock validation</b> — real-time availability check before checkout</div>
+                    <div class="log-line" data-fr>→ <b>Journal des mouvements</b> — chaque entrée/sortie tracée dans une table dédiée</div>
+                    <div class="log-line" data-en>→ <b>Movement log</b> — every stock movement recorded in a dedicated table</div>
+                    <div class="log-line" data-fr>→ <b>Alertes</b> — notification automatique en cas de stock bas</div>
+                    <div class="log-line" data-en>→ <b>Alerts</b> — automatic low-stock notifications</div>
+                    <div class="log-line" data-fr>→ <b>Export</b> — génération de rapports Excel en un clic</div>
+                    <div class="log-line" data-en>→ <b>Export</b> — one-click Excel report generation</div>
+                </div>
+
+                <div class="stack">
+                    <span class="chip">C#</span>
+                    <span class="chip">WPF / XAML</span>
+                    <span class="chip">MySQL</span>
+                    <span class="chip">ClosedXML</span>
+                    <span class="chip" data-fr>Git — versionnage</span>
+                    <span class="chip" data-en>Git — version control</span>
+                </div>
+
+                <div class="project-actions">
+                    <a href="https://github.com/SaraBajia/Gestion_de_stock" target="_blank" rel="noopener noreferrer" class="github-btn">
+                        <span>GitHub Repository</span>
+                        <span>↗️</span>
+                    </a>
+                </div>
+            </div>
         </div>
-        <div class="manifest-body">
-            <p data-fr>
-                Application web permettant de suivre ses candidatures professionnelles :
-                tableau de bord avec statistiques, gestion complète des candidatures,
-                analyse par graphique et calendrier des entretiens.
-                Authentification sécurisée par compte utilisateur.
-            </p>
-            <p data-en>
-                Web application to track job applications: dashboard with live statistics,
-                full application management, chart-based analytics and an interview calendar.
-                Secure per-account authentication.
-            </p>
-            <div class="log">
-                <div class="log-line" data-fr>→ <b>Tableau de bord</b> — statistiques en direct, pipeline des candidatures, entretiens à venir</div>
-                <div class="log-line" data-en>→ <b>Dashboard</b> — live statistics, application pipeline, upcoming interviews</div>
-                <div class="log-line" data-fr>→ <b>Candidatures</b> — ajout, modification, recherche et filtrage par statut</div>
-                <div class="log-line" data-en>→ <b>Applications</b> — add, edit, search and filter by status</div>
-                <div class="log-line" data-fr>→ <b>Analytics</b> — graphique donut, taux de réussite et insights de carrière</div>
-                <div class="log-line" data-en>→ <b>Analytics</b> — donut chart, success rate and career insights</div>
-                <div class="log-line" data-fr>→ <b>Calendrier</b> — chronologie des entretiens et candidatures</div>
-                <div class="log-line" data-en>→ <b>Calendar</b> — interview and application timeline</div>
-                <div class="log-line" data-fr>→ <b>Authentification</b> — comptes utilisateurs sécurisés par JWT</div>
-                <div class="log-line" data-en>→ <b>Authentication</b> — secure JWT-based user accounts</div>
+
+        <div class="manifest reveal" style="margin-top:28px;">
+            <div class="manifest-head">
+                <div>
+                    <h3>JobTrack Professional</h3>
+                    <div class="sub" data-fr>Application web Full Stack · React + .NET/C# · Base de données MySQL</div>
+                    <div class="sub" data-en>Full Stack web application · React + .NET/C# · MySQL database</div>
+                </div>
+                <span class="status-chip" data-fr>Projet personnel</span>
+                <span class="status-chip" data-en>Personal project</span>
             </div>
-            <div class="stack">
-                <span class="chip">React</span>
-                <span class="chip">C# / .NET</span>
-                <span class="chip">MySQL</span>
-                <span class="chip">JWT Auth</span>
-                <span class="chip" data-fr>Git — versionnage</span>
-                <span class="chip" data-en>Git — version control</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/SaraBajia/JobTrack_Application"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="github-btn">
-                    <span>GitHub Repository</span>
-                    <span>↗</span>
-                </a>
+
+            <div class="manifest-body">
+                <p data-fr>Application web permettant de suivre ses candidatures professionnelles : tableau de bord avec statistiques, gestion complète des candidatures, analyse par graphique et calendrier des entretiens. Authentification sécurisée par compte utilisateur.</p>
+                <p data-en>Web application to track job applications: dashboard with live statistics, full application management, chart-based analytics and an interview calendar. Secure per-account authentication.</p>
+
+                <div class="log">
+                    <div class="log-line" data-fr>→ <b>Tableau de bord</b> — statistiques en direct, pipeline des candidatures, entretiens à venir</div>
+                    <div class="log-line" data-en>→ <b>Dashboard</b> — live statistics, application pipeline, upcoming interviews</div>
+                    <div class="log-line" data-fr>→ <b>Candidatures</b> — ajout, modification, recherche et filtrage par statut</div>
+                    <div class="log-line" data-en>→ <b>Applications</b> — add, edit, search and filter by status</div>
+                    <div class="log-line" data-fr>→ <b>Analytics</b> — graphique donut, taux de réussite et insights de carrière</div>
+                    <div class="log-line" data-en>→ <b>Analytics</b> — donut chart, success rate and career insights</div>
+                    <div class="log-line" data-fr>→ <b>Calendrier</b> — chronologie des entretiens et candidatures</div>
+                    <div class="log-line" data-en>→ <b>Calendar</b> — interview and application timeline</div>
+                    <div class="log-line" data-fr>→ <b>Authentification</b> — comptes utilisateurs sécurisés par JWT</div>
+                    <div class="log-line" data-en>→ <b>Authentication</b> — secure JWT-based user accounts</div>
+                </div>
+
+                <div class="stack">
+                    <span class="chip">React</span>
+                    <span class="chip">C# / .NET</span>
+                    <span class="chip">MySQL</span>
+                    <span class="chip">JWT Auth</span>
+                    <span class="chip" data-fr>Git — versionnage</span>
+                    <span class="chip" data-en>Git — version control</span>
+                </div>
+
+                <div class="project-actions">
+                    <a href="https://github.com/SaraBajia/JobTrack_Application" target="_blank" rel="noopener noreferrer" class="github-btn">
+                        <span>GitHub Repository</span>
+                        <span>↗️</span>
+                    </a>
+                </div>
             </div>
         </div>
     </div>
-</div>
 </section>
+
 <section id="contact" class="contact">
     <div class="wrap">
-    <div class="section-tag reveal" data-fr>06 — CONTACT</div>
-    <div class="section-tag reveal" data-en>06 — CONTACT</div>
-    <div class="contact-grid reveal">
-        <div>
-            <h2 data-fr>Construisons quelque chose ensemble.</h2>
-            <h2 data-en>Let's build something together.</h2>
-            <p data-fr>
-                Je suis ouverte aux opportunités, stages et projets en développement logiciel.
-                N'hésitez pas à me contacter pour échanger.
-            </p>
-            <p data-en>
-                I am open to opportunities, internships and software development projects.
-                Feel free to reach out and connect.
-            </p>
-        </div>
-        <div class="contact-links">
-            <a href="mailto:bajiasara71@gmail.com">bajiasara71@gmail.com</a>
-            <a href="tel:+212716233460">+212 716 233 460</a>
-            <a href="https://www.linkedin.com/in/sara-el-bajia"
-               target="_blank"
-               rel="noopener noreferrer">
-                linkedin.com/in/sara-el-bajia
-            </a>
-            <a href="https://github.com/SaraBajia"
-               target="_blank"
-               rel="noopener noreferrer">
-                github.com/SaraBajia
-            </a>
+        <div class="section-tag reveal" data-fr>06 — CONTACT</div>
+        <div class="section-tag reveal" data-en>06 — CONTACT</div>
+
+        <div class="contact-grid reveal">
+            <div>
+                <h2 data-fr>Construisons quelque chose ensemble.</h2>
+                <h2 data-en>Let's build something together.</h2>
+                <p data-fr>Je suis ouverte aux opportunités, stages et projets en développement logiciel. N'hésitez pas à me contacter pour échanger.</p>
+                <p data-en>I am open to opportunities, internships and software development projects. Feel free to reach out and connect.</p>
+            </div>
+
+            <div class="contact-links">
+                <a href="mailto:bajiasara71@gmail.com">bajiasara71@gmail.com</a>
+                <a href="tel:+212716233460">+212 716 233 460</a>
+                <a href="https://www.linkedin.com/in/sara-el-bajia" target="_blank" rel="noopener noreferrer">linkedin.com/in/sara-el-bajia</a>
+                <a href="https://github.com/SaraBajia" target="_blank" rel="noopener noreferrer">github.com/SaraBajia</a>
+            </div>
         </div>
     </div>
-</div>
 </section>
+
 <footer>
     <span data-fr>SARA.DEV · PORTFOLIO 2026 · MAROC</span>
     <span data-en>SARA.DEV · PORTFOLIO 2026 · MOROCCO</span>
 </footer>
+
 <script src="script.js"></script>
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
     const btnFr = document.getElementById("btn-fr");
     const btnEn = document.getElementById("btn-en");
+
     function setLanguage(language) {
         if (language === "en") {
             document.body.classList.remove("lang-fr");
@@ -467,19 +441,14 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         localStorage.setItem("preferredLanguage", language);
     }
-    btnFr.addEventListener("click", function () {
-        setLanguage("fr");
-    });
-    btnEn.addEventListener("click", function () {
-        setLanguage("en");
-    });
+
+    btnFr.addEventListener("click", function () { setLanguage("fr"); });
+    btnEn.addEventListener("click", function () { setLanguage("en"); });
+
     const savedLanguage = localStorage.getItem("preferredLanguage");
-    if (savedLanguage === "en") {
-        setLanguage("en");
-    } else {
-        setLanguage("fr");
-    }
+    if (savedLanguage === "en") { setLanguage("en"); } else { setLanguage("fr"); }
 });
 </script>
+
 </body>
 </html>
